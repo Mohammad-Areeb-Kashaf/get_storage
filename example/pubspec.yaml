@@ -26,12 +26,16 @@ dependencies:
   get_storage:
     path: ../
   path_provider: 
-  get:
+  get: 
+    git:
+      url: https://github.com/Mohammad-Areeb-Kashaf/getx.git
+      ref: master
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.4
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
